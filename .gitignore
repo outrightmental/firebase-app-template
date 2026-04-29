@@ -1,0 +1,27 @@
+.env
+/resources/
+
+.DS_Store
+/.idea
+
+.hugo_build.lock
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Firebase
+.firebase/
+
+# Vite
+.env
+*.local
+
+# VS Code
+.vscode/
+
+# Logs
+logs/
+*.log

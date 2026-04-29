@@ -1,0 +1,7 @@
+{
+  "projects": {
+    "default": "watermelon-dev",
+    "dev": "watermelon-dev",
+    "prod": "watermelon-prod"
+  }
+}

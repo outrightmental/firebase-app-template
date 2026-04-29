@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Watermelon</title>
+  <meta name="description" content="Watermelon — web platform template.">
+
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="Watermelon" />
+  <link rel="manifest" href="/site.webmanifest" />
+
+  <link rel="preload" href="/fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf" as="font" type="font/ttf" crossorigin>
+
+  <script type="module" src="./index.ts"></script>
+</head>
+<body>
+  <style>
+    @font-face {
+      font-family: 'Roboto';
+      src: url('/fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+      font-weight: 100 900;
+      font-stretch: 75% 100%;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Roboto';
+      src: url('/fonts/Roboto/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+      font-weight: 100 900;
+      font-stretch: 75% 100%;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Roboto Condensed';
+      src: url('/fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf') format('truetype');
+      font-weight: 100 900;
+      font-stretch: 75%;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Roboto Condensed';
+      src: url('/fonts/Roboto/Roboto-Italic-VariableFont_wdth,wght.ttf') format('truetype');
+      font-weight: 100 900;
+      font-stretch: 75%;
+      font-style: italic;
+      font-display: swap;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+      --body-bg: #ffffff;
+      --body-color: #333;
+      --dark-bg: #0f0f0f;
+      --dark-color: #e0e0e0;
+      background: var(--body-bg);
+      color: var(--body-color);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    html[data-theme='dark'] body {
+      --body-bg: var(--dark-bg);
+      --body-color: var(--dark-color);
+    }
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme='light']) body {
+        --body-bg: var(--dark-bg);
+        --body-color: var(--dark-color);
+      }
+    }
+  </style>
+  <app-shell></app-shell>
+</body>
+</html>

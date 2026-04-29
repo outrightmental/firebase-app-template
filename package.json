@@ -1,0 +1,30 @@
+{
+  "name": "watermelon",
+  "version": "0.1.0",
+  "description": "Watermelon — web platform template",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "web-test-runner"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/outrightmental/watermelon.git"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "firebase": "^12.10.0",
+    "lit": "^3.3.2",
+    "vanilla-cookieconsent": "^3.1.0"
+  },
+  "devDependencies": {
+    "@open-wc/testing": "^4.0.0",
+    "@types/mocha": "^10.0.10",
+    "@web/dev-server-esbuild": "^1.0.5",
+    "@web/test-runner": "^0.20.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  }
+}
